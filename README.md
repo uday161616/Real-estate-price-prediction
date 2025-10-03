@@ -32,3 +32,16 @@ python3 -m venv venv
 ```bash
 pip install -r requirements.txt
 ```
+
+---
+
+**Alternatively, you can use the provided setup scripts:**
+
+- For Linux/macOS:
+  ```bash
+  bash setup.sh
+  ```
+- For Windows:
+  ```bat
+  setup.bat
+  ```
